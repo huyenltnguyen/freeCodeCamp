@@ -4,7 +4,6 @@ import { Trans, useTranslation } from 'react-i18next';
 import emmaImg from '../../../assets/images/landing/Emma.png';
 import sarahImg from '../../../assets/images/landing/Sarah.png';
 import shawnImg from '../../../assets/images/landing/Shawn.png';
-import { LazyImage } from '../../helpers';
 import BigCallToAction from './big-call-to-action';
 
 const Testimonials = (): JSX.Element => {
@@ -24,10 +23,11 @@ const Testimonials = (): JSX.Element => {
             className='testimonial-card-header'
             data-testid='testimonials-endorser-image-container'
           >
-            <LazyImage
+            <img
               alt={t('landing.testimonials.shawn.img-alt')}
               className='testimonial-image'
               src={shawnImg}
+              loading='lazy'
             />
           </div>
 
@@ -55,10 +55,11 @@ const Testimonials = (): JSX.Element => {
             className='testimonial-card-header'
             data-testid='testimonials-endorser-image-container'
           >
-            <LazyImage
+            <img
               alt={t('landing.testimonials.sarah.img-alt')}
               className='testimonial-image'
               src={sarahImg}
+              loading='lazy'
             />
           </div>
 
@@ -86,10 +87,11 @@ const Testimonials = (): JSX.Element => {
             className='testimonial-card-header'
             data-testid='testimonials-endorser-image-container'
           >
-            <LazyImage
+            <img
               alt={t('landing.testimonials.emma.img-alt')}
               className='testimonial-image'
               src={emmaImg}
+              loading='lazy'
             />
           </div>
 
